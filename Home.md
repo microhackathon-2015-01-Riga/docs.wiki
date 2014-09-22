@@ -19,7 +19,7 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 
 ## Architecture plan
 
-![Architecture plan](http://drive.google.com/uc?export=view&id=0B4mHLrLla3S8VXg5cnZ3ZXhVU1E)
+[Click to see the plan](http://drive.google.com/uc?export=view&id=0B4mHLrLla3S8VXg5cnZ3ZXhVU1E)
 
 # Servers
 
