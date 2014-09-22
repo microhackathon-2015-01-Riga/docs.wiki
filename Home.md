@@ -33,24 +33,29 @@ todo
 todo
 
 ## Graphite
-todo
+* [Graphite](http://graphite.warsjawa.uservices.pl/)
+* [Grafana](http://grafana.warsjawa.uservices.pl/)
 
 # Microservices addresses
 
 ## UI
-todo 
+http://...:8051 
 
 ## FraudDetectionService
-todo 
+http://...:8055
 
 ## LoanApplicationDecisionMaker
-todo 
+http://...:8053
 
 ## ClientService
-todo 
+http://...:8054 
 
 ## ReportingService
-todo 
+http://...:8050 
 
 ## MarketingOfferGenerator
-todo 
+http://...:8052 
+
+# Special thanks
+
+I'd like to thank @wybczu for helping me setting up the infrastructure, @mchmielarz for the help with the microservices and AWS as a one of the sponsors of Warsjawa.
