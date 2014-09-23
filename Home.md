@@ -24,7 +24,7 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 # Servers
 
 ## Apps
-todo
+* [Rundeck](http://rundeck.warsjawa.uservices.pl:4440)
 
 ## Nexus
 todo
