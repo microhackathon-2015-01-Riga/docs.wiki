@@ -21,20 +21,13 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 
 [Click to see the plan](http://drive.google.com/uc?export=view&id=0B4mHLrLla3S8VXg5cnZ3ZXhVU1E)
 
-# Servers
+# Tools
 
-## Apps
 * [Rundeck](http://rundeck.warsjawa.uservices.pl:4440)
-
-## Nexus
-todo
-
-## Loggers
-todo
-
-## Graphite
+* [Nexus](http://nexus.warsjawa.uservices.pl:8081/nexus/)
 * [Graphite](http://graphite.warsjawa.uservices.pl/)
 * [Grafana](http://grafana.warsjawa.uservices.pl/)
+* [Kibana](http://kibana.warsjawa.uservices.pl/) - todo
 
 # Microservices addresses
 
