@@ -27,7 +27,8 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 * [Nexus](http://nexus.warsjawa.uservices.pl:8081/nexus/)
 * [Graphite](http://graphite.warsjawa.uservices.pl/)
 * [Grafana](http://grafana.warsjawa.uservices.pl/)
-* [Kibana](http://kibana.warsjawa.uservices.pl/) - todo
+* [Kibana](http://kibana.warsjawa.uservices.pl/)
+* [Exhibitor](http://exhibitor.warsjawa.uservices.pl/)
 
 # Microservices addresses
 
