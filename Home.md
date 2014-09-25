@@ -33,27 +33,38 @@ Each of the microservices will have a predefined port at which it will listen to
 # Microservices addresses
 
 ## UI
+
 [http://apps.warsjawa.uservices.pl:8051](http://apps.warsjawa.uservices.pl:8051)
+
 [Swagger](http://apps.warsjawa.uservices.pl:8051/swagger/index.html)
 
 ## FraudDetectionService
+
 [http://apps.warsjawa.uservices.pl:8055](http://apps.warsjawa.uservices.pl:8055)
+
 [Swagger](http://apps.warsjawa.uservices.pl:8055/swagger/index.html)
 
 ## LoanApplicationDecisionMaker
+
 [http://apps.warsjawa.uservices.pl:8053](http://apps.warsjawa.uservices.pl:8053)
 [Swagger](http://apps.warsjawa.uservices.pl:8053/swagger/index.html)
 
 ## ClientService
+
 [http://apps.warsjawa.uservices.pl:8054](http://apps.warsjawa.uservices.pl:8054)
+
 [Swagger](http://apps.warsjawa.uservices.pl:8054/swagger/index.html)
 
 ## ReportingService
+
 [http://apps.warsjawa.uservices.pl:8050](http://apps.warsjawa.uservices.pl:8050)
+
 [Swagger](http://apps.warsjawa.uservices.pl:8050/swagger/index.html)
 
 ## MarketingOfferGenerator
+
 [http://apps.warsjawa.uservices.pl:8052](http://apps.warsjawa.uservices.pl:8052)
+
 [Swagger](http://apps.warsjawa.uservices.pl:8052/swagger/index.html)
 
 # Special thanks
