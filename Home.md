@@ -37,7 +37,6 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 
 ## FraudDetectionService
 [http://apps.warsjawa.uservices.pl:8055](http://apps.warsjawa.uservices.pl:8055)
-http://...:8055
 
 ## LoanApplicationDecisionMaker
 [http://apps.warsjawa.uservices.pl:8053](http://apps.warsjawa.uservices.pl:8053)
