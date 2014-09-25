@@ -125,6 +125,7 @@ PUT /api/marketing/{loanApplicationId}
 ## LoanApplicationDecisionMaker
 
 [http://apps.warsjawa.uservices.pl:8053](http://apps.warsjawa.uservices.pl:8053)
+
 [Swagger](http://apps.warsjawa.uservices.pl:8053/swagger/index.html)
 
 ## ClientService
