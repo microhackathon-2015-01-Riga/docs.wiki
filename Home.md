@@ -92,8 +92,10 @@ PUT /api/marketing/{loanApplicationId}
 
 ```
 {
-    "firstName" : "text",
-    "lastName" : "text",
+    "person" : {
+        "firstName" : "text",
+        "lastName" : "text"
+    },
     "decision" : "text"
 }
 ```
