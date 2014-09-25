@@ -33,22 +33,23 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 # Microservices addresses
 
 ## UI
-http://...:8051 
+[http://apps.warsjawa.uservices.pl:8051](http://apps.warsjawa.uservices.pl:8051)
 
 ## FraudDetectionService
+[http://apps.warsjawa.uservices.pl:8055](http://apps.warsjawa.uservices.pl:8055)
 http://...:8055
 
 ## LoanApplicationDecisionMaker
-http://...:8053
+[http://apps.warsjawa.uservices.pl:8053](http://apps.warsjawa.uservices.pl:8053)
 
 ## ClientService
-http://...:8054 
+[http://apps.warsjawa.uservices.pl:8054](http://apps.warsjawa.uservices.pl:8054)
 
 ## ReportingService
-http://...:8050 
+[http://apps.warsjawa.uservices.pl:8050](http://apps.warsjawa.uservices.pl:8050)
 
 ## MarketingOfferGenerator
-http://...:8052 
+[http://apps.warsjawa.uservices.pl:8052](http://apps.warsjawa.uservices.pl:8052)
 
 # Special thanks
 
