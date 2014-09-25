@@ -27,64 +27,70 @@ Each of the microservices will have a predefined port at which it will listen to
 
 PUT /api/loanApplication/{loanApplicationId}
 
+```
 {
     "firstName" : "text",
     "lastName" : "text",
     "job" : "text",
     "amount" : number
-}
+}```
 
 ###LoanApplicationDecisionMaker
 
 PUT /api/loanApplication/{loanApplicationId}
 
+```
 {
     "firstName" : "text",
     "lastName" : "text",
     "job" : "text",
     "amount" : number,
     "fraudStatus" : "text"
-}
+}```
 
 ###ClientService
 
 POST /clients
 
+```
 {
     "firstName" : "text",
     "lastName" : "text",
     "id" : "text" (This is actually the loan application identifier.)
-}
+}```
 
 ###ReportingService
 
 POST /clients
 
+```
 {
     "firstName" : "text",
     "lastName" : "text",
     "loanId" : "text" (This is actually the loan application identifier.)
-}
+}```
 
 POST /reporting
 
+```
 {
     "loanId" : "text",
     "job" : "text",
     "amount" : number,
     "fraudStatus" : "text",
     "decision" : "text"
-}
+}```
 
 ###MarketingOfferGenerator
 
 PUT /api/marketing/{loanApplicationId}
 
+```
 {
     "firstName" : "text",
     "lastName" : "text",
     "decision" : "text"
-}
+}```
 
 
 # Tools
