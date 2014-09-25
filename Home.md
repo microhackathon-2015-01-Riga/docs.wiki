@@ -28,7 +28,7 @@ https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/
 * [Graphite](http://graphite.warsjawa.uservices.pl/)
 * [Grafana](http://grafana.warsjawa.uservices.pl/)
 * [Kibana](http://kibana.warsjawa.uservices.pl/)
-* [Exhibitor](http://exhibitor.warsjawa.uservices.pl/)
+* [Exhibitor](http://exhibitor.warsjawa.uservices.pl:8080/exhibitor/v1/ui/index.html)
 
 # Microservices addresses
 
