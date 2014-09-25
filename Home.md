@@ -33,7 +33,8 @@ PUT /api/loanApplication/{loanApplicationId}
     "lastName" : "text",
     "job" : "text",
     "amount" : number
-}```
+}
+```
 
 ###LoanApplicationDecisionMaker
 
@@ -46,7 +47,8 @@ PUT /api/loanApplication/{loanApplicationId}
     "job" : "text",
     "amount" : number,
     "fraudStatus" : "text"
-}```
+}
+```
 
 ###ClientService
 
@@ -57,7 +59,8 @@ POST /clients
     "firstName" : "text",
     "lastName" : "text",
     "id" : "text" (This is actually the loan application identifier.)
-}```
+}
+```
 
 ###ReportingService
 
@@ -68,7 +71,8 @@ POST /clients
     "firstName" : "text",
     "lastName" : "text",
     "loanId" : "text" (This is actually the loan application identifier.)
-}```
+}
+```
 
 POST /reporting
 
@@ -79,7 +83,8 @@ POST /reporting
     "amount" : number,
     "fraudStatus" : "text",
     "decision" : "text"
-}```
+}
+```
 
 ###MarketingOfferGenerator
 
@@ -90,9 +95,8 @@ PUT /api/marketing/{loanApplicationId}
     "firstName" : "text",
     "lastName" : "text",
     "decision" : "text"
-}```
-
-
+}
+```
 # Tools
 
 * [Rundeck](http://rundeck.warsjawa.uservices.pl:4440)
