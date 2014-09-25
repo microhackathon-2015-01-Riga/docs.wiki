@@ -21,6 +21,72 @@ Each of the microservices will have a predefined port at which it will listen to
 
 [Click to see the plan](http://drive.google.com/uc?export=view&id=0B4mHLrLla3S8VXg5cnZ3ZXhVU1E)
 
+## Formats of incoming messages
+
+###FraudDetectionService
+
+PUT /api/loanApplication/{loanApplicationId}
+
+{
+    "firstName" : "text",
+    "lastName" : "text",
+    "job" : "text",
+    "amount" : number
+}
+
+###LoanApplicationDecisionMaker
+
+PUT /api/loanApplication/{loanApplicationId}
+
+{
+    "firstName" : "text",
+    "lastName" : "text",
+    "job" : "text",
+    "amount" : number,
+    "fraudStatus" : "text"
+}
+
+###ClientService
+
+POST /clients
+
+{
+    "firstName" : "text",
+    "lastName" : "text",
+    "id" : "text" (This is actually the loan application identifier.)
+}
+
+###ReportingService
+
+POST /clients
+
+{
+    "firstName" : "text",
+    "lastName" : "text",
+    "loanId" : "text" (This is actually the loan application identifier.)
+}
+
+POST /reporting
+
+{
+    "loanId" : "text",
+    "job" : "text",
+    "amount" : number,
+    "fraudStatus" : "text",
+    "decision" : "text"
+}
+
+###MarketingOfferGenerator
+
+PUT /api/marketing/{loanApplicationId}
+
+{
+    "firstName" : "text",
+    "lastName" : "text",
+    "decision" : "text"
+}
+
+
 # Tools
 
 * [Rundeck](http://rundeck.warsjawa.uservices.pl:4440)
