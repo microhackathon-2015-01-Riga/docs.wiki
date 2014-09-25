@@ -15,7 +15,7 @@ Each of the microservices will have a predefined port at which it will listen to
 
 ## Architecture draft
 
-https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/edit?usp=sharing
+[Click to see the draft](https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/edit?usp=sharing)
 
 ## Architecture plan
 
