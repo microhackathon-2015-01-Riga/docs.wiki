@@ -11,6 +11,14 @@ Well, let your team pick a service and start coding. Once you commit and push, T
 
 Each of the microservices will have a predefined port at which it will listen to requests so you don't have to worry about that.
 
+# I have a UI based microservice - where is my readme?!
+
+Check this out [boot-microservice-gui-readme](https://github.com/4finance/boot-microservice-gui)
+
+# I have a backend based microservice - where is my readme?!
+
+Check this out [boot-microservice-readme](https://github.com/4finance/boot-microservice)
+
 # How to run my microservice locally
 
 We give you Spring profiles! Just add a system property:
