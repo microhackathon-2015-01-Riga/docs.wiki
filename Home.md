@@ -116,11 +116,15 @@ PUT /api/marketing/{loanApplicationId}
 
 [Swagger](http://apps.warsjawa.uservices.pl:8051/swagger/index.html)
 
+[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/UI)
+
 ## FraudDetectionService
 
 [http://apps.warsjawa.uservices.pl:8055](http://apps.warsjawa.uservices.pl:8055)
 
 [Swagger](http://apps.warsjawa.uservices.pl:8055/swagger/index.html)
+
+[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/FraudDetectionService)
 
 ## LoanApplicationDecisionMaker
 
@@ -128,11 +132,15 @@ PUT /api/marketing/{loanApplicationId}
 
 [Swagger](http://apps.warsjawa.uservices.pl:8053/swagger/index.html)
 
+[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/LoanApplicationDecisionMaker)
+
 ## ClientService
 
 [http://apps.warsjawa.uservices.pl:8054](http://apps.warsjawa.uservices.pl:8054)
 
 [Swagger](http://apps.warsjawa.uservices.pl:8054/swagger/index.html)
+
+[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/ClientService)
 
 ## ReportingService
 
@@ -140,11 +148,15 @@ PUT /api/marketing/{loanApplicationId}
 
 [Swagger](http://apps.warsjawa.uservices.pl:8050/swagger/index.html)
 
+[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/ReportingService)
+
 ## MarketingOfferGenerator
 
 [http://apps.warsjawa.uservices.pl:8052](http://apps.warsjawa.uservices.pl:8052)
 
 [Swagger](http://apps.warsjawa.uservices.pl:8052/swagger/index.html)
+
+[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/MarketingOfferGenerator)
 
 # Special thanks
 
