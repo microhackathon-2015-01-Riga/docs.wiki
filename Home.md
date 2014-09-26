@@ -11,6 +11,14 @@ Well, let your team pick a service and start coding. Once you commit and push, T
 
 Each of the microservices will have a predefined port at which it will listen to requests so you don't have to worry about that.
 
+# How to run my microservice locally
+
+We give you Spring profiles! Just add a system property:
+
+```
+-Dspring.profiles.active=dev
+```
+
 # Architecture
 
 ## Architecture draft
