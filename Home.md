@@ -66,7 +66,7 @@ POST /clients
 {
     "firstName" : "text",
     "lastName" : "text",
-    "id" : "text" (This is actually the loan application identifier.)
+    "loanId" : "text" (This is actually the loan application identifier.)
 }
 ```
 
