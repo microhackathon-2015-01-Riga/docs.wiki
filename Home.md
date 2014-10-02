@@ -117,63 +117,63 @@ PUT /api/marketing/{loanApplicationId}
 ```
 # Tools
 
-* [Rundeck](http://rundeck.warsjawa.uservices.pl:4440)
-* [Nexus](http://nexus.warsjawa.uservices.pl:8081/nexus/)
-* [Graphite](http://graphite.warsjawa.uservices.pl/)
-* [Grafana](http://grafana.warsjawa.uservices.pl/)
-* [Kibana](http://kibana.warsjawa.uservices.pl/)
-* [Exhibitor](http://apps.warsjawa.uservices.pl:8080/exhibitor/v1/ui/index.html)
+* [Rundeck](http://rundeck.4finance.uservices.pl:4440)
+* [Nexus](http://nexus.4finance.uservices.pl:8081/nexus/)
+* [Graphite](http://graphite.4finance.uservices.pl/)
+* [Grafana](http://grafana.4finance.uservices.pl/)
+* [Kibana](http://kibana.4finance.uservices.pl/)
+* [Exhibitor](http://apps.4finance.uservices.pl:8080/exhibitor/v1/ui/index.html)
 
 # Microservices addresses
 
 ## UI
 
-[http://apps.warsjawa.uservices.pl:8051](http://apps.warsjawa.uservices.pl:8051)
+[http://apps.4finance.uservices.pl:8051](http://apps.4finance.uservices.pl:8051)
 
-[Swagger](http://apps.warsjawa.uservices.pl:8051/swagger/index.html)
+[Swagger](http://apps.4finance.uservices.pl:8051/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/UI)
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/UI)
 
 ## FraudDetectionService
 
-[http://apps.warsjawa.uservices.pl:8055](http://apps.warsjawa.uservices.pl:8055)
+[http://apps.4finance.uservices.pl:8055](http://apps.4finance.uservices.pl:8055)
 
-[Swagger](http://apps.warsjawa.uservices.pl:8055/swagger/index.html)
+[Swagger](http://apps.4finance.uservices.pl:8055/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/FraudDetectionService)
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/FraudDetectionService)
 
 ## LoanApplicationDecisionMaker
 
-[http://apps.warsjawa.uservices.pl:8053](http://apps.warsjawa.uservices.pl:8053)
+[http://apps.4finance.uservices.pl:8053](http://apps.4finance.uservices.pl:8053)
 
-[Swagger](http://apps.warsjawa.uservices.pl:8053/swagger/index.html)
+[Swagger](http://apps.4finance.uservices.pl:8053/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/LoanApplicationDecisionMaker)
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/LoanApplicationDecisionMaker)
 
 ## ClientService
 
-[http://apps.warsjawa.uservices.pl:8054](http://apps.warsjawa.uservices.pl:8054)
+[http://apps.4finance.uservices.pl:8054](http://apps.4finance.uservices.pl:8054)
 
-[Swagger](http://apps.warsjawa.uservices.pl:8054/swagger/index.html)
+[Swagger](http://apps.4finance.uservices.pl:8054/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/ClientService)
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
 
 ## ReportingService
 
-[http://apps.warsjawa.uservices.pl:8050](http://apps.warsjawa.uservices.pl:8050)
+[http://apps.4finance.uservices.pl:8050](http://apps.4finance.uservices.pl:8050)
 
-[Swagger](http://apps.warsjawa.uservices.pl:8050/swagger/index.html)
+[Swagger](http://apps.4finance.uservices.pl:8050/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/ReportingService)
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ReportingService)
 
 ## MarketingOfferGenerator
 
-[http://apps.warsjawa.uservices.pl:8052](http://apps.warsjawa.uservices.pl:8052)
+[http://apps.4finance.uservices.pl:8052](http://apps.4finance.uservices.pl:8052)
 
-[Swagger](http://apps.warsjawa.uservices.pl:8052/swagger/index.html)
+[Swagger](http://apps.4finance.uservices.pl:8052/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/warsjawa-microservice-hackathon/MarketingOfferGenerator)
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/MarketingOfferGenerator)
 
 # Special thanks
 
-I'd like to thank @wybczu for helping me setting up the infrastructure, @mchmielarz for the help with the microservices and AWS as a one of the sponsors of Warsjawa.
+I'd like to thank @wybczu for helping me setting up the infrastructure, @mchmielarz for the help with the microservices and AWS as a one of the sponsors of 4finance.
