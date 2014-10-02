@@ -1,7 +1,7 @@
-Warsjawa Microservice Hackathon
+4finance Riga Microservice Hackathon
 ================================
 
-Welcome to the Warsjawa's Microservice Hackathon!
+Welcome to the 4finance Riga!
 
 Here you find all information required for you to work during the Hackathon.
 
