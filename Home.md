@@ -176,4 +176,4 @@ PUT /api/marketing/{loanApplicationId}
 
 # Special thanks
 
-I'd like to thank @wybczu for helping me setting up the infrastructure, @mchmielarz for the help with the microservices and AWS as a one of the sponsors of 4finance.
+I'd like to thank @wybczu for helping me setting up the infrastructure, @mchmielarz for the help with the microservices.
