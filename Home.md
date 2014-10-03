@@ -19,6 +19,12 @@ Check this out [boot-microservice-gui-readme](https://github.com/4finance/boot-m
 
 Check this out [boot-microservice-readme](https://github.com/4finance/boot-microservice)
 
+# I have to implement a microservice with a DB - what should I do?
+
+For a relational DB use H2 in memory.
+
+For a NoSQL one use [Fongo](https://github.com/fakemongo/fongo) in compile scope.
+
 # How to run my microservice locally
 
 We give you Spring profiles! Just add a system property:
