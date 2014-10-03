@@ -43,9 +43,9 @@ We give you Spring profiles! Just add a system property:
 
 [Click to see the plan](http://drive.google.com/uc?export=view&id=0B4mHLrLla3S8VXg5cnZ3ZXhVU1E)
 
-## Formats of incoming messages
+## Formats of incoming messages (only suggestion! decide yourself)
 
-###FraudDetectionService
+### FraudDetectionService
 
 PUT /api/loanApplication/{loanApplicationId}
 
@@ -54,7 +54,8 @@ PUT /api/loanApplication/{loanApplicationId}
     "firstName" : "text",
     "lastName" : "text",
     "job" : "text",
-    "amount" : number
+    "amount" : number,
+    "age" : number
 }
 ```
 
@@ -74,29 +75,41 @@ PUT /api/loanApplication/{loanApplicationId}
 
 ###ClientService
 
-POST /clients
+POST /api/client
 
 ```
 {
     "firstName" : "text",
     "lastName" : "text",
+    "age": number,
+    "loanId" : "text" (This is actually the loan application identifier.)
+}
+```
+###LoanApplicationService
+
+POST /api/loanApplication
+
+```
+{
+    "amount": number,
     "loanId" : "text" (This is actually the loan application identifier.)
 }
 ```
 
 ###ReportingService
 
-POST /clients
+POST /api/client
 
 ```
 {
     "firstName" : "text",
     "lastName" : "text",
+    "age": number,
     "loanId" : "text" (This is actually the loan application identifier.)
 }
 ```
 
-POST /reporting
+POST /api/reporting
 
 ```
 {
