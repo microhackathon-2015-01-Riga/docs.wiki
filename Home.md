@@ -80,7 +80,7 @@ PUT /api/loanApplication/{loanApplicationId}
 GET /api/loanApplication/{loanApplicationId}
 ```
 {
-    "applicationId" : number,
+    "applicationId" : "text",
     "result" : boolean
 }
 ```
