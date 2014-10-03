@@ -1,7 +1,7 @@
 4finance Riga Microservice Hackathon
 ================================
 
-Welcome to the 4finance Riga!
+Welcome to the 4finance Riga Hackathon!
 
 Here you find all information required for you to work during the Hackathon.
 
