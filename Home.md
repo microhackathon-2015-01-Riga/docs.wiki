@@ -78,6 +78,12 @@ PUT /api/loanApplication/{loanApplicationId}
 ```
 
 GET /api/loanApplication/{loanApplicationId}
+```
+{
+    "applicationId" : number,
+    "result" : boolean
+}
+```
 
 ###ClientService
 
