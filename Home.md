@@ -31,7 +31,7 @@ We give you Spring profiles! Just add a system property:
 
 ## Architecture draft
 
-[Click to see the draft](https://docs.google.com/document/d/1l39GXwB9GZhTynGyFuU6ZDI41k8iysPpsZMMVWarSkk/edit?usp=sharing)
+[Click to see the draft](https://drive.google.com/file/d/0B4mHLrLla3S8VHd3QXZrZ25yb1U/view?usp=sharing)
 
 ## Architecture plan
 
