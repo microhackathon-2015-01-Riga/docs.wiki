@@ -142,6 +142,7 @@ PUT /api/marketing/{loanApplicationId}
 * [Grafana](http://grafana.hackathon.dev.4finance.net/)
 * [Kibana](http://kibana.hackathon.dev.4finance.net/)
 * [Exhibitor](http://apps.hackathon.dev.4finance.net:8080/exhibitor/v1/ui/index.html)
+* [Jenkins](http://jenkins.hackathon.dev.4finance.net:8080/)
 
 # Microservices addresses
 
