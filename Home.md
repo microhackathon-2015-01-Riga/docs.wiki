@@ -7,7 +7,7 @@ Here you find all information required for you to work during the Hackathon.
 
 # Ok what should I do now? 
 
-Well, let your team pick a service and start coding. Once you commit and push, Travis-CI will build that for you and upload your JAR to nexus. Next Travis will trigger deployment via Rundeck to the apps server. 
+Well, let your team pick a service and start coding. Once you commit and push, Jenkins will build that for you and upload your JAR to nexus. Next Rundeck will deploy your application to the apps server. 
 
 Each of the microservices will have a predefined port at which it will listen to requests so you don't have to worry about that.
 
