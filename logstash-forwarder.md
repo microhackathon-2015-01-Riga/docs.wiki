@@ -1,0 +1,97 @@
+{
+  
+  "network": {
+    "servers": ["{{ logstash_lumberjack_host }}:{{ logstash_lumberjack_port }}"],
+    "ssl key": "/etc/ssl/private/logstash-forwarder.key",
+    "ssl ca": "/etc/ssl/certs/logstash-forwarder.pem",
+    "timeout": 15
+  },
+  "files": [
+    {
+      "paths": [
+        "/var/log/messages",
+        "/var/log/auth.log"
+      ],
+      "fields": {"type": "syslog" }
+    },
+    {
+      "paths": [ 
+        "/var/log/faillog",
+        "/var/log/fail2ban.log"
+      ],
+      "fields": {"type": "fail2ban" }
+    },
+    {
+      "paths": [ "/var/log/postgresql/pg_log/*.log" ],
+      "fields": { "type": "postgresql" }
+    },
+    {
+      "paths": [ "-" ],
+      "fields": { "type": "stdin" }
+    },
+    {
+      "paths": [ "/var/log/nginx/access.log" ],
+      "fields": { "type": "nginx-access" }
+    },
+    {
+      "paths": [ "/var/log/nginx/error.log" ],
+      "fields": { "type": "nginx-error" }
+    },
+    {
+      "paths": [ "/var/www/*/log/logstash_production.log" ],
+      "fields": { "type": "rails" }
+    },
+    {
+      "paths": [ "/srv/deploy/test/pl/warsjawa/warsjava-client-service/logs/*.log" ],
+      "fields": { "type": "prepared-warsjava-client-service" }
+    },
+    {
+      "paths": [ "/srv/deploy/test/pl/warsjawa/warsjava-fraud-detection-service/logs/*.log" ],
+      "fields": { "type": "prepared-warsjava-fraud-detection-service" }
+    },
+    {
+      "paths": [ "/srv/deploy/test/pl/warsjawa/warsjava-loan-application-decision-maker/logs/*.log" ],
+      "fields": { "type": "prepared-warsjava-decision-maker" }
+    },
+    {
+      "paths": [ "/srv/deploy/test/pl/warsjawa/warsjava-ui/logs/*.log" ],
+      "fields": { "type": "prepared-warsjava-ui" }
+    },
+    {
+      "paths": [ "/srv/deploy/test/pl/warsjawa/warsjava-marketing-offer-generator/logs/*.log" ],
+      "fields": { "type": "prepared-warsjava-marketing-offer-generator" }
+    },
+    {
+      "paths": [ "/srv/deploy/test/pl/warsjawa/warsjava-reporting-service/logs/*.log" ],
+      "fields": { "type": "prepared-warsjava-reporting-service" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/client-service/logs/*.log" ],
+      "fields": { "type": "client-service" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/loan-application-service/logs/*.log" ],
+      "fields": { "type": "loan-application-service" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/fraud-detection-service/logs/*.log" ],
+      "fields": { "type": "fraud-detection-service" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/loan-application-decision-maker/logs/*.log" ],
+      "fields": { "type": "decision-maker" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/ui/logs/*.log" ],
+      "fields": { "type": "ui" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/marketing-offer-generator/logs/*.log" ],
+      "fields": { "type": "marketing-offer-generator" }
+    },
+    {
+      "paths": [ "/srv/deploy/com/ofg/reporting-service/logs/*.log" ],
+      "fields": { "type": "reporting-service" }
+    }
+  ]
+}
