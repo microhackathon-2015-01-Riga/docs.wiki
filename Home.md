@@ -5,6 +5,10 @@ Welcome to the 4finance Riga Hackathon!
 
 Here you find all information required for you to work during the Hackathon.
 
+# Link to the presentation
+
+[Presentation about microservices](https://docs.google.com/presentation/d/1alWCqeNK2KT-bjidlGZ_tvoN5hYQT0VBhbMcrOzkGyU/edit?usp=sharing)
+
 # Ok what should I do now? 
 
 Well, let your team pick a service and start coding. Once you commit and push, Jenkins will build that for you and upload your JAR to nexus. Next Rundeck will deploy your application to the apps server. 
