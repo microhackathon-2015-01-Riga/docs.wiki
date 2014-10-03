@@ -138,6 +138,15 @@ PUT /api/marketing/{loanApplicationId}
     "decision" : "text"
 }
 ```
+
+GET /api/marketing/{firstName}_{lastName}
+
+```
+{
+    "marketingOffer" : "text"
+}
+```
+
 # Tools
 
 * [Rundeck](http://rundeck.hackathon.dev.4finance.net:4440)
