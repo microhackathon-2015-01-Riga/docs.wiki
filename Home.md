@@ -136,60 +136,68 @@ PUT /api/marketing/{loanApplicationId}
 ```
 # Tools
 
-* [Rundeck](http://rundeck.4finance.uservices.pl:4440)
-* [Nexus](http://nexus.4finance.uservices.pl:8081/nexus/)
-* [Graphite](http://graphite.4finance.uservices.pl/)
-* [Grafana](http://grafana.4finance.uservices.pl/)
-* [Kibana](http://kibana.4finance.uservices.pl/)
-* [Exhibitor](http://apps.4finance.uservices.pl:8080/exhibitor/v1/ui/index.html)
+* [Rundeck](http://rundeck.hackathon.dev.4finance.net:4440)
+* [Nexus](http://nexus.hackathon.dev.4finance.net:8081/nexus/)
+* [Graphite](http://graphite.hackathon.dev.4finance.net/)
+* [Grafana](http://grafana.hackathon.dev.4finance.net/)
+* [Kibana](http://kibana.hackathon.dev.4finance.net/)
+* [Exhibitor](http://apps.hackathon.dev.4finance.net:8080/exhibitor/v1/ui/index.html)
 
 # Microservices addresses
 
 ## UI
 
-[http://apps.4finance.uservices.pl:8051](http://apps.4finance.uservices.pl:8051)
+[http://apps.hackathon.dev.4finance.net:8050](http://apps.hackathon.dev.4finance.net:8050)
 
-[Swagger](http://apps.4finance.uservices.pl:8051/swagger/index.html)
+[Swagger](http://apps.hackathon.dev.4finance.net:8050/swagger/index.html)
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/UI)
 
 ## FraudDetectionService
 
-[http://apps.4finance.uservices.pl:8055](http://apps.4finance.uservices.pl:8055)
+[http://apps.hackathon.dev.4finance.net:8051](http://apps.hackathon.dev.4finance.net:8051)
 
-[Swagger](http://apps.4finance.uservices.pl:8055/swagger/index.html)
+[Swagger](http://apps.hackathon.dev.4finance.net:8051/swagger/index.html)
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/FraudDetectionService)
 
 ## LoanApplicationDecisionMaker
 
-[http://apps.4finance.uservices.pl:8053](http://apps.4finance.uservices.pl:8053)
+[http://apps.hackathon.dev.4finance.net:8052](http://apps.hackathon.dev.4finance.net:8052)
 
-[Swagger](http://apps.4finance.uservices.pl:8053/swagger/index.html)
+[Swagger](http://apps.hackathon.dev.4finance.net:8052/swagger/index.html)
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/LoanApplicationDecisionMaker)
 
-## ClientService
+## ReportingService
 
-[http://apps.4finance.uservices.pl:8054](http://apps.4finance.uservices.pl:8054)
+[http://apps.hackathon.dev.4finance.net:8053](http://apps.hackathon.dev.4finance.net:8053)
 
-[Swagger](http://apps.4finance.uservices.pl:8054/swagger/index.html)
+[Swagger](http://apps.hackathon.dev.4finance.net:8053/swagger/index.html)
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
 
-## ReportingService
+## ClientService
 
-[http://apps.4finance.uservices.pl:8050](http://apps.4finance.uservices.pl:8050)
+[http://apps.hackathon.dev.4finance.net:8054](http://apps.hackathon.dev.4finance.net:8054)
 
-[Swagger](http://apps.4finance.uservices.pl:8050/swagger/index.html)
+[Swagger](http://apps.hackathon.dev.4finance.net:8054/swagger/index.html)
+
+[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
+
+## LoanApplicationService
+
+[http://apps.hackathon.dev.4finance.net:8055](http://apps.hackathon.dev.4finance.net:8055)
+
+[Swagger](http://apps.hackathon.dev.4finance.net:8055/swagger/index.html)
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ReportingService)
 
 ## MarketingOfferGenerator
 
-[http://apps.4finance.uservices.pl:8052](http://apps.4finance.uservices.pl:8052)
+[http://apps.hackathon.dev.4finance.net:8056](http://apps.hackathon.dev.4finance.net:8056)
 
-[Swagger](http://apps.4finance.uservices.pl:8052/swagger/index.html)
+[Swagger](http://apps.hackathon.dev.4finance.net:8056/swagger/index.html)
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/MarketingOfferGenerator)
 
