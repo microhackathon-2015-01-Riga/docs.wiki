@@ -77,6 +77,8 @@ PUT /api/loanApplication/{loanApplicationId}
 }
 ```
 
+GET /api/loanApplication/{loanApplicationId}
+
 ###ClientService
 
 POST /api/client
