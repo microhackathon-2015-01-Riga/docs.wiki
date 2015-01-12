@@ -7,7 +7,7 @@ Here you find all information required for you to work during the Hackathon.
 
 # Link to the presentation
 
-[Presentation about microservices](https://docs.google.com/presentation/d/1alWCqeNK2KT-bjidlGZ_tvoN5hYQT0VBhbMcrOzkGyU/edit?usp=sharing)
+[Presentation about microservices](https://docs.google.com/presentation/d/12pxXL-NfPQOuxeDetXIRAbrAHMmK7svw94ib0UHse6I/edit?usp=sharing)
 
 # Ok what should I do now? 
 
@@ -225,4 +225,4 @@ GET /api/marketing/{firstName}_{lastName}
 
 # Special thanks
 
-I'd like to thank @wybczu for helping me setting up the infrastructure, @mchmielarz for the help with the microservices.
+I'd like to thank @wybczu for helping me setting up the infrastructure
