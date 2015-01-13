@@ -97,7 +97,7 @@ POST /api/client
     "loanId" : "text" (This is actually the loan application identifier.)
 }
 ```
-###LoanApplicationService
+###LoanApplicationService - janis, elvis
 
 POST /api/loanApplication
 
