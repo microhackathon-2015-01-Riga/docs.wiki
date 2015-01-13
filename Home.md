@@ -85,7 +85,7 @@ GET /api/loanApplication/{loanApplicationId}
 }
 ```
 
-###ClientService
+###ClientService - janis, elvis
 
 POST /api/client
 
@@ -167,7 +167,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 # Microservices addresses
 
-## UI - Deniss
+## UI
 
 [http://apps.hackathon.dev.4finance.net:8050](http://apps.hackathon.dev.4finance.net:8050)
 
