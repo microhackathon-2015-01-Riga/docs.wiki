@@ -173,15 +173,11 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8050/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/UI)
-
 ## FraudDetectionService - Andrejs
 
 [http://apps.hackathon.dev.4finance.net:8051](http://apps.hackathon.dev.4finance.net:8051)
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8051/swagger/index.html)
-
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/FraudDetectionService)
 
 ## LoanApplicationDecisionMaker - Sandris
 
@@ -189,15 +185,11 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8052/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/LoanApplicationDecisionMaker)
-
 ## ReportingService - Valentine
 
 [http://apps.hackathon.dev.4finance.net:8053](http://apps.hackathon.dev.4finance.net:8053)
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8053/swagger/index.html)
-
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
 
 ## ClientService - janis, elvis
 
@@ -205,23 +197,17 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8054/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
-
 ## LoanApplicationService - Vadims and Jurijs
 
 [http://apps.hackathon.dev.4finance.net:8055](http://apps.hackathon.dev.4finance.net:8055)
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8055/swagger/index.html)
 
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ReportingService)
-
 ## MarketingOfferGenerator  Edgars
 
 [http://apps.hackathon.dev.4finance.net:8056](http://apps.hackathon.dev.4finance.net:8056)
 
 [Swagger](http://apps.hackathon.dev.4finance.net:8056/swagger/index.html)
-
-[Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/MarketingOfferGenerator)
 
 # Special thanks
 
