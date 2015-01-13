@@ -167,7 +167,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 # Microservices addresses
 
-## UI
+## UI - Deniss
 
 [http://apps.hackathon.dev.4finance.net:8050](http://apps.hackathon.dev.4finance.net:8050)
 
