@@ -97,7 +97,7 @@ POST /api/client
     "loanId" : "text" (This is actually the loan application identifier.)
 }
 ```
-###LoanApplicationService - janis, elvis
+###LoanApplicationService
 
 POST /api/loanApplication
 
@@ -199,7 +199,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
 
-## ClientService
+## ClientService - janis, elvis
 
 [http://apps.hackathon.dev.4finance.net:8054](http://apps.hackathon.dev.4finance.net:8054)
 
