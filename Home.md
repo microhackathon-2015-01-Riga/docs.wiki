@@ -183,7 +183,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/FraudDetectionService)
 
-## LoanApplicationDecisionMaker
+## LoanApplicationDecisionMaker - Sandris
 
 [http://apps.hackathon.dev.4finance.net:8052](http://apps.hackathon.dev.4finance.net:8052)
 
