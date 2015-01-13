@@ -207,7 +207,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ClientService)
 
-## LoanApplicationService
+## LoanApplicationService - Vadims and Jurijs
 
 [http://apps.hackathon.dev.4finance.net:8055](http://apps.hackathon.dev.4finance.net:8055)
 
