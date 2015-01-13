@@ -175,7 +175,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/UI)
 
-## FraudDetectionService - Andrejs, Edgars
+## FraudDetectionService
 
 [http://apps.hackathon.dev.4finance.net:8051](http://apps.hackathon.dev.4finance.net:8051)
 
@@ -215,7 +215,7 @@ GET /api/marketing/{firstName}_{lastName}
 
 [Travis - build and deploy](https://travis-ci.org/4finance-microservice-hackathon/ReportingService)
 
-## MarketingOfferGenerator
+## MarketingOfferGenerator Andrejs, Edgars
 
 [http://apps.hackathon.dev.4finance.net:8056](http://apps.hackathon.dev.4finance.net:8056)
 
